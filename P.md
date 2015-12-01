@@ -1,0 +1,4 @@
+SEGUNDA
+PA
+GI 
+NA
